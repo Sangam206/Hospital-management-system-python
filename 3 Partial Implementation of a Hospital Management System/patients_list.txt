@@ -1,0 +1,5 @@
+ID |         Name         |  Age  |    Phone    |  Postcode  | Symptoms 
+----------------------------------------------------------
+1  | Sara Smith           | 20    | 07012345678 | B1 234    |  heart pain 
+2  | Mike Jones           | 37    | 07555551234 | L2 2AB    |  Head ache 
+3  | Daivd Smith          | 15    | 07123456789 | C1 ABC    |  vain pain 
